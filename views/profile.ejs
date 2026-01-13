@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/profile.css">
+   
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="logout">
+            <a href="/api/logout">Logout</a>
+        </div>
+
+        <h3>Hello, <%= user.name %>
+        </h3>
+        <h5>you can create a new post</h5>
+        <form class="post-form" action="/api/post" method="post">
+            <textarea name="content" id="textarea"></textarea>
+            <input type="submit" value="Create New Post">
+        </form>
+    </div>
+
+    <div class="posts">
+        <h3>Your posts</h3>
+        <div class="postcontainer">
+            <% user.posts.reverse().forEach(function(post){ %>
+                <h4>@ <%= user.name %>
+                </h4>
+                <p>
+                    <%= post.content %>
+                </p>
+                <a href="">Like</a>
+                <a href="">edit</a>
+
+
+                <% }) %>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

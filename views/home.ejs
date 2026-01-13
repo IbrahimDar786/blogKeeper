@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <link rel="stylesheet" href="/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <nav class="nav-container">
+    <div class="logo">
+        <h1>BlogKeeper</h1>
+    </div>
+    <div class="navlist">
+        <ul class="ul-nav">
+            <li><a href="/"></a>Home</li>
+            <li><a href="/api/about">About</a></li>
+            <li><a href="/api/contact">Contact</a></li>
+            <li><a href="/api/register">Register</a></li>
+            <li><a href="/api/profile">Profile</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+  </nav>
+  <main>
+    <h1>Welcome to BlogKeeper Web app</h1>
+    <img src="/blogImage.jpeg" alt="blogImage">
+  </main>
+    <footer class="footer">
+        <div class="ContactLabel">
+        <h4>
+             I am very Interested in Learnng from Working Professionals and On-going 
+            Live Projects. 
+            Contact: daribrahim643@gmail.com
+        </h4> 
+        </div>
+        <div class="socialProfiles">
+            <ul>
+            <li><a href="https://www.linkedin.com/in/mohammad-ibrahim-dar-429350398?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+        <li><a href="https://github.com/IbrahimDar786" target="_blank"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://www.instagram.com/yourprofile" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+            <p>@copyright 2026 made with love by ibrahim </p>
+        </div>
+    </footer>
+
+<script>
+    document.querySelector('.hamburger').addEventListener('click', () => {
+        document.querySelector('.ul-nav').classList.toggle('active');
+    });
+</script>
+</body>
+</html>
